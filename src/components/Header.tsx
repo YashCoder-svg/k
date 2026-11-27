@@ -32,7 +32,7 @@ export function Header({ formattedTime, lastSaved, onSubmit }: HeaderProps) {
 
           <div className="flex flex-col justify-center">
             <span className="text-white/85 text-[11.5px] leading-tight font-normal">
-              Aryan
+              Yogita
             </span>
             <div className="flex items-center gap-2 mt-0.5">
               <span className="text-white text-[13px] font-semibold tracking-[0.01em] leading-tight">
